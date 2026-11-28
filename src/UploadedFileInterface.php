@@ -13,11 +13,12 @@ interface UploadedFileInterface
      *     size: int,
      *     error: int
      * } $data
-     * @return UploadedFileInterface 
+     * @return UploadedFileInterface
      */
     public static function fromArray(array $data): UploadedFileInterface;
 
-    /** @return array{
+    /**
+     * @return array{
      *     name: string,
      *     type: string,
      *     tmp_name: string,
@@ -27,43 +28,50 @@ interface UploadedFileInterface
      */
     public function getRawData(): array;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getName(): string;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getType(): string;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getTmpName(): ?string;
 
-    /** @return int 
+    /**
+     * @return int
      */
     public function getSize(): int;
 
-    /** @return int 
+    /**
+     * @return int
      */
     public function getError(): int;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getErrorMessage(): ?string;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getPath(): ?string;
 
     /**
-     * @param string $name 
-     * @return UploadedFileInterface 
+     * @param string $name
+     * @return UploadedFileInterface
      */
     public function withName(string $name): UploadedFileInterface;
 
     /**
-     * @param string $path 
-     * @return void 
+     * @param string $path
+     * @return void
      */
     public function moveTo(string $path): void;
 }

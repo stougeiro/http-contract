@@ -8,8 +8,8 @@ use Stringable;
 interface UriInterface extends Stringable
 {
     /**
-     * @param string $url 
-     * @return UriInterface 
+     * @param string $url
+     * @return UriInterface
      */
     public static function fromUrl(string $url): UriInterface;
 
@@ -24,43 +24,52 @@ interface UriInterface extends Stringable
      *     query?: array<mixed>,
      *     fragment?: null|string
      * } $data
-     * @return UriInterface 
+     * @return UriInterface
      */
     public static function fromArray(array $data): UriInterface;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getScheme(): string;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getHost(): string;
 
-    /** @return null|int 
+    /**
+     * @return null|int
      */
     public function getPort(): ?int;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getUser(): ?string;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getPass(): ?string;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getAuthority(): string;
 
-    /** @return string 
+    /**
+     * @return string
      */
     public function getPath(): string;
 
-    /** @return array<mixed> 
+    /**
+     * @return array<mixed>
      */
     public function getQuery(): array;
 
-    /** @return null|string 
+    /**
+     * @return null|string
      */
     public function getFragment(): ?string;
 }
