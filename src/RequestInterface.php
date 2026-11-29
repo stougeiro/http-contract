@@ -33,13 +33,13 @@ interface RequestInterface
     public function hasHeader(string $name): bool;
 
     /**
-     * @return array<string, mixed>
+     * @return array<string, array<string, string>>
      */
     public function getCookies(): array;
 
     /**
      * @param string $name
-     * @return null|array<string, mixed>
+     * @return null|array<string, string>
      */
     public function getCookie(string $name): ?array;
 

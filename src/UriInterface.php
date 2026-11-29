@@ -21,7 +21,7 @@ interface UriInterface extends Stringable
      *     user?: null|string,
      *     pass?: null|string,
      *     path?: string,
-     *     query?: array<mixed>,
+     *     query?: array<string, mixed>,
      *     fragment?: null|string
      * } $data
      * @return UriInterface
@@ -64,7 +64,7 @@ interface UriInterface extends Stringable
     public function getPath(): string;
 
     /**
-     * @return array<mixed>
+     * @return array<string, mixed>
      */
     public function getQuery(): array;
 
