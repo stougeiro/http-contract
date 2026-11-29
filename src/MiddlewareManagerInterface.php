@@ -12,10 +12,14 @@ interface MiddlewareManagerInterface
     public function add(MiddlewareInterface $middleware): void;
 
     /**
-     * @param MiddlewareInterface $middleware
+     * Defines the handler that ends the pipeline. It receives the request and
+     * response and produces the final response (no $next): the pipeline's
+     * terminal step.
+     *
+     * @param RequestHandlerInterface $handler
      * @return void
      */
-    public function setFinalHandler(MiddlewareInterface $middleware): void;
+    public function setFinalHandler(RequestHandlerInterface $handler): void;
 
     /**
      * @param RequestInterface $request
