@@ -10,7 +10,7 @@ interface MiddlewareInterface
     /**
      * @param RequestInterface $request
      * @param ResponseInterface $response
-     * @param Closure $next
+     * @param Closure(RequestInterface, ResponseInterface): ResponseInterface $next
      * @return ResponseInterface
      */
     public function process(RequestInterface $request, ResponseInterface $response, Closure $next): ResponseInterface;
